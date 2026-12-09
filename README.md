@@ -1,14 +1,14 @@
 # Hi, I'm Vamshi 👋
 
-🎯 BCA undergrad building toward a career in **Cloud Computing, Automation, DevOps & AI Infrastructure**
+🎯 BCA undergrad building toward a career in **Cloud Computing, DevOps, Automation & AI Infrastructure**
 
-🚀 Learning to build, deploy, and automate systems end-to-end — from containers to CI/CD to cloud
+🚀 Learning to build, test, deploy, and automate systems end-to-end — from containers to CI/CD to cloud
 
 🔧 **Tech I'm working with:**
-- **Cloud:** AWS
-- **DevOps:** Docker, Kubernetes, CI/CD, Git/GitHub Actions
 - **OS:** Linux, Network
-- **Languages:** Python, (front-end) , C++, C, java , (supabase)
+- **Cloud:** AWS
+- **DevOps:** Docker, Kubernetes, CI/CD, Git/GitHub , GitHub Actions
+- **Languages:** Python , BASH , (front-end) , C , C++ , java , (superbase)
 - **Exploring:** Infrastructure as Code (Terraform)
 
 📌 **Right now:**
